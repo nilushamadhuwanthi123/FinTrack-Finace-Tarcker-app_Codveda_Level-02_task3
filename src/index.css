@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-emerald: #10B981;
+  --color-emerald-dim: #05966930;
+  --color-blue: #3B82F6;
+  --color-violet: #8B5CF6;
+  --color-amber: #F59E0B;
+  --color-expense: #EF4444;
+
+  --color-bg-light: #F8FAFC;
+  --color-surface-light: #FFFFFF;
+  --color-bg-dark: #0F172A;
+  --color-surface-dark: #1E293B;
+
+  --color-text-light: #334155;
+  --color-text-dark: #F8FAFC;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg-light);
+  color: var(--color-text-light);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color .35s ease, color .35s ease;
+}
+
+html.dark body {
+  background: var(--color-bg-dark);
+  color: var(--color-text-dark);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #94a3b833; border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b866; }
+
+/* Focus states for accessibility */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid var(--color-emerald);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Surface / card system */
+.surface {
+  background: var(--color-surface-light);
+  border: 1px solid #E2E8F0;
+}
+html.dark .surface {
+  background: var(--color-surface-dark);
+  border: 1px solid #33415580;
+}
+
+.surface-2 {
+  background: #F1F5F9;
+}
+html.dark .surface-2 {
+  background: #16213380;
+}
+
+/* Growth-line signature background, used sparingly */
+.growth-grid {
+  background-image:
+    linear-gradient(#33415512 1px, transparent 1px),
+    linear-gradient(90deg, #33415512 1px, transparent 1px);
+  background-size: 28px 28px;
+}
