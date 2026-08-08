@@ -77,3 +77,5 @@ src/
   a different browser/device starts fresh.
 - Insights on the dashboard are generated from simple, explainable rules applied to
   your own data — there is no AI involved.
+
+  FinTrack_StaticApp: 
