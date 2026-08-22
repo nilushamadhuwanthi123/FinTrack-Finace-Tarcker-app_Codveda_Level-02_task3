@@ -3,6 +3,8 @@
 A polished, component-based React application for tracking income, expenses, budgets and
 financial goals — built for **Level 2, Task 3: Introduction to Front-End Frameworks**.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-fintrack-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://fintrack-nilusha.vercel.app)
+
 ## Tech stack
 
 - **React 19** + **Vite** — front-end framework and build tooling
